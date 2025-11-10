@@ -1,0 +1,14 @@
+# Node / React
+node_modules
+dist
+.env
+.vscode
+
+# Build outputs
+client/dist
+server/target
+server/build
+
+# System files
+.DS_Store
+Thumbs.db
